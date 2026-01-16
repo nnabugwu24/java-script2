@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="slider.css">
+</head>
+<body>
+     <!--image switcher 1
+   create an array of image URLS , create *two button* "Next" and "Previous"
+   .Requirements
+   .show one image at a time
+   .clicking "Next" changes to the next image
+   .clicking "Previous" changes to the prvious image
+   .wrap around when reaching start/end
+   (basicall your slider but simplified) -->
+
+    <div class="container">  
+    <button class="left">
+        Prev
+    </button>
+    <button class="right">
+       Next  
+     </button>
+     
+
+     <div class="slider">
+     <img src="image-daniel.jpg" alt=""/>
+     <img src="image-jeanette.jpg" alt=""/>
+     <img src="image-jonathan.jpg" alt=""/>
+     <img src="image-kira.jpg" alt=""/>
+     </div>
+    </div> 
+
+
+
+    
+</body>
+<script src="slider.js"></script>
+</html> 
+
+<!--Simple Carousel (slider lite) 8
+  create a container with *3 imgaes in a row (side by side)
+  Add two buttons
+  .<
+  .>
+  use a count value to move the container horizontally with
+  slider.style.translate= `-${count}px`
+   
+  Rules
+    . Move 300px per click
+    . wrap when at the end or beginning -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="slider.css">
+</head>
+
+<body>
+    <div class="container">
+        <button class="right">
+            >
+        </button>
+        <button class="left">
+            < 
+        </button>
+
+                <div class="slider">
+                    <img src="image-daniel.jpg"> <img src="image-jeanette.jpg"> <img src="image-jonathan.jpg">
+                </div>
+    </div>
+
+</body>
+<script src="slider.js"></script>
+
+</html> -->
